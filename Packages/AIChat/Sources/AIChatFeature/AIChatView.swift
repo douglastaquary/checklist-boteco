@@ -326,10 +326,30 @@ private struct AIChatHeader: View {
       Text("AI do Beco")
         .font(.headline.weight(.semibold))
         .foregroundStyle(palette.foreground)
-      Text("ChecklistBoteco · dados do Beco da Praia")
-        .font(.caption)
-        .foregroundStyle(palette.mutedForeground)
-        .lineLimit(1)
+        .frame(width: 44, height: 44)
+        .background(BecoChatGlassCapsule(palette: palette))
+
+      VStack(alignment: .leading, spacing: 2) {
+        Text("AI do Beco")
+          .font(.headline.weight(.semibold))
+          .foregroundStyle(palette.foreground)
+        Text("Xocoalho · dados do Beco da Praia")
+          .font(.caption)
+          .foregroundStyle(palette.mutedForeground)
+          .lineLimit(1)
+      }
+
+      Spacer(minLength: 8)
+
+      HStack(spacing: 14) {
+        Image(systemName: "square.and.pencil")
+        Image(systemName: "ellipsis")
+      }
+      .font(.system(size: 17, weight: .semibold))
+      .foregroundStyle(palette.foreground)
+      .frame(height: 44)
+      .padding(.horizontal, 16)
+      .background(BecoChatGlassCapsule(palette: palette))
     }
     .frame(maxWidth: .infinity, alignment: .leading)
   }
